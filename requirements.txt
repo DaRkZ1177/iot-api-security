@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-jose
+passlib
+scikit-learn
+numpy
+streamlit
+requests
+streamlit-autorefresh
+PyJWT
